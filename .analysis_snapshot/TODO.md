@@ -1,0 +1,32 @@
+- [x] Form builder
+- [x] Form preview
+- [x] Share form
+- [x] Delete form
+- [x] Submissions
+- [x] Timeline
+- [x] Send email on submission
+- [x] Settings
+- [x] Refactor
+- [x] Remove excessive shadows
+- [x] Fix pagination
+- [x] Add head tags (SEO)
+- [x] Tag page (CRUD)
+- [x] Home page
+- [x] Finish Page after submission
+- [x] Webhooks
+- [x] Align default design for pages (based on settings page)
+- [x] Analytics
+- [x] AI assistant for form building
+- [x] CSV Export
+- [x] Filtering by tags
+- [x] Allow only admin to certain actions (Delete form, view submissions, etc)
+- [x] Remove attachments from chat
+- [x] Fix SSR for Form Page
+- [x] Fix AI assistant tool calls
+- [x] Human Refactor when possible
+- [x] Protect Routes
+- [x] Rename project to "Landuci Form"
+- [x] Add Sentry
+- [ ] Deploy to production
+- [ ] Custom domain support
+- [ ] QA Tests in production

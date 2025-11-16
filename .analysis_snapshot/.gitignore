@@ -1,0 +1,12 @@
+.env.prod
+.env.local
+
+node_modules
+
+.tanstack
+
+.vscode
+
+dist
+.wrangler
+.output
